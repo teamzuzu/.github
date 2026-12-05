@@ -1,3 +1,6 @@
-## welcome
+# 🛸🦆🧃 TEAMZUZU 🧃🦆🛸
 
-odd homelab stuff
+> 🐸 solutions to problems that don't exist. 🥔
+
+> ⚡ convert electricity into disappointment. 🔥
+
