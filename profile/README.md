@@ -1,3 +1,3 @@
-# 🛸🦆🧃🛸🦆🧃🛸🦆🧃🛸🦆
-# 🛸🦆🧃TEAMZUZU🧃🛸🦆
-# 🛸🦆🧃🛸🦆🧃🛸🦆🧃🛸🦆
+# teamzuzu 
+
+```homelab stuff```
